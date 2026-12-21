@@ -5,36 +5,38 @@ sidebar_position: 2
 
 import SparqlEditor from "@site/src/components/SparqlEditor";
 
-# SPARQL
+# Het SPARQL-endpoint
 
-De [linked data-datasets](../datasets) zijn te bevragen via het publieke SPARQL-endpoint van Stichting WO2Net op LDMax:
+Het SPARQL-endpoint van Stichting WO2Net is te vinden op het [Linked Data Platform LDMax](https://www.ldmax.nl/organisaties/wo2net).
 
 ```text
-https://platform.ldmax.nl/organisaties/wo2net/query
+https://sparql.ldmax.nl/wo2net
 ```
 
 ### Wat kun je hier doen?
 
-De SPARQL IDE is bedoeld voor gerichte datavragen. Je kiest een organisatie met endpoint, schrijft of plakt een query en ziet de resultaten direct in tabel-, kaart- of JSON-vorm. Queries kunnen lokaal worden opgeslagen in de browser.
+Met het SPARQL-endpoint kun je gerichte datavragen stellen aan de [open datasets](/datasets) van Oorlogsbronnen en de resultaten lokaal opslaan, zonder eerst de hele dataset te downloaden. 
 
-## Aanpak
+## De SPARQL IDE
 
-Start met het bestuderen van de voorbeeldqueries op deze pagina of begin met een eenvoudige SELECT met LIMIT op [https://platform.ldmax.nl/organisaties/wo2net/query](https://platform.ldmax.nl/organisaties/wo2net/query). Voer de query uit en controleer eerst of de bindings logisch zijn. Verfijn daarna pas met extra joins, filters en aggregaties.
+Het SPARQL-endpoint heeft ook een web interface (de IDE), waarmee je interactief query's schrijft, test, debugt en visualiseert in plaats van handmatig HTTP- of curl-requests te bouwen.
 
-Het is verreweg het beste om je queries direct uit te voeren op [https://platform.ldmax.nl/organisaties/wo2net/query](https://platform.ldmax.nl/organisaties/wo2net/query). Alleen de ARK URI's van personen [resolven](contentnegotiation) ook buiten het LDMax platform naar de knowledge graph.
+```text
+https://www.ldmax.nl/query?slug=wo2net
+```
 
+:::tip[Opgeslagen query's]
 
-## Opgeslagen queries
-
-Gebruik binnen LDMax opgeslagen queries voor terugkerende analyses. Zo houd je werkbare queryversies bij en hoef je niet steeds opnieuw te beginnen.
-
-:::tip[Probeer het hieronder direct]
-
-De queryblokken op deze pagina zijn **uitvoerbaar**: pas ze aan en druk op de knop (of `Ctrl` + `Enter`).
+Gebruik binnen LDMax opgeslagen query's voor terugkerende analyses. Zo houd je werkbare query versies bij en hoef je niet steeds opnieuw te beginnen.
 
 :::
 
-## Een persoon zoeken
+
+## Voorbeelden
+
+Start met het bestuderen van de voorbeeld query's op deze pagina, of ga direct naar [https://www.ldmax.nl/query?slug=wo2net](https://www.ldmax.nl/query?slug=wo2net). Daar zijn nog meer voorbeelden beschikbaar. Voer de zoekopdracht eerst uit en kijk of de uitkomsten kloppen. Pas daarna maak je hem specifieker met extra toevoegingen, koppelingen en voorwaarden.
+
+### Een persoon zoeken
 
 [Persoonsreconstructies](/schema#PersoonsReconstructieShape) zijn te doorzoeken op naam of andere biografische gegevens. Een combinatie is ook mogelijk.
 
@@ -53,10 +55,9 @@ ORDER BY ASC(?naam)
 LIMIT 10`}
 />
 
+### Bronnen over een persoon zoeken
 
-## Bronnen over een persoon zoeken
-
-[Bronnen](/schema#objecten) uit WOII collecties hebben ook vaak betrekking op personen, maar maken niet perse onderdeel uit van de persoonsreconstructie. In dit voorbeeld zoeken we via de relatie `sdo:about` door alle collecties heen naar foto's waarop Anne Frank is afgebeeld:
+[Bronnen](/schema#objecten) uit WOII-collecties hebben ook vaak betrekking op personen, maar maken niet perse onderdeel uit van de persoonsreconstructie. In dit voorbeeld zoeken we via de relatie `sdo:about` door alle collecties heen naar foto's waarop Anne Frank is afgebeeld:
 
 <SparqlEditor
   query={`PREFIX sdo: <https://schema.org/>
@@ -76,5 +77,5 @@ LIMIT 20`}
 ## Zelf aan de slag
 
 - Meer taakgerichte voorbeelden staan in het [cookbook](/sparql-cookbook/).
-- Het datamodel achter deze queries is beschreven in het [applicatieprofiel](/schema).
-- Houd rekening met de licentie ([CC-BY-NC-SA 4.0](/rechten-en-gebruik)) en met de timeout van het endpoint: houd queries gericht en gebruik `LIMIT`.
+- Het datamodel achter deze query's is beschreven in het [applicatieprofiel](/schema).
+- Houd rekening met de licentie ([CC-BY-NC-SA 4.0](/rechten-en-gebruik)) en met de timeout van het endpoint: houd query's gericht en gebruik `LIMIT`.
