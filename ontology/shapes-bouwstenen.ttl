@@ -44,7 +44,7 @@ ob:Base_DateOrInteger   a sh:PropertyShape ; sh:or ([sh:datatype xsd:date] [sh:d
 # =================================================================
 
 # --- Identificatie en Naamgeving ---
-ob:Rule_name               sh:path sdo:name ;           sh:node ob:Base_String .
+ob:Rule_name               sh:path sdo:name ;           sh:node ob:Base_String ; sh:minCount 1 ; sh:maxCount 1 .
 ob:Rule_name_rec           sh:path sdo:name ;           sh:node ob:Base_String ; sh:minCount 1 ; sh:maxCount 1 .
 ob:Rule_identifier         sh:path sdo:identifier ;     sh:node ob:Base_String ; sh:minCount 1 ; sh:maxCount 1 .
 ob:Rule_deceased           sh:path picom:deceased ;     sh:node ob:Base_String ; sh:maxCount 1 .

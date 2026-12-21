@@ -204,7 +204,7 @@ ob:ArchiefShape a sh:NodeShape ;
     
 ### --- BESCHRIJVINGEN VAN ARCHIEVEN ---
 ob:ArchiveDescriptionShape a sh:NodeShape ;
-    sh:targetClass ob:Deescription ;
+    sh:targetClass ob:Description ;
     sh:name "Archiefbeschrijving"@nl ;
     sh:description "Uitgebreide beschrijving van archieftoegangen"@nl ;
     
