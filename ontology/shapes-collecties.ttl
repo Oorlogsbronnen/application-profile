@@ -48,7 +48,7 @@ ob:CreativeWorkShape a sh:NodeShape ;
     sh:property [
         sh:path sdo:additionalType ;
         sh:name "Type"@nl ;
-        sh:description "Aanvullende classificatie of typering van het werk in tekstvorm OF nadere classificatie van archieven als niod:Archive of niod:ArchiveFile."@nl ;
+        sh:description "Aanvullende classificatie of typering van het werk in tekstvorm."@nl ;
         sh:node ob:Rule_additionalType ;
     ] ;
     sh:property [
@@ -102,12 +102,6 @@ ob:CreativeWorkShape a sh:NodeShape ;
         sh:name "Maker"@nl ;
         sh:description "De maker van het werk (tekst of IRI van persoon uit de Oorlogsbronnen personendataset)."@nl ;
         sh:node ob:Rule_creator ;
-    ] ;
-    sh:property [
-        sh:path sdo:contributor ;
-        sh:name "Bijdrager"@nl ;
-        sh:description "Persoon die heeft bijgedragen aan de totstandkoming van het werk (tekst of IRI van persoon uit de Oorlogsbronnen personendataset)."@nl ;
-        sh:node ob:Rule_contributor ;
     ] ;
     sh:property [
         sh:path sdo:publisher ;
@@ -190,10 +184,41 @@ ob:ArchiefShape a sh:NodeShape ;
         sh:node ob:Rule_text ;
     ] ;
     sh:property [
+        sh:path sdo:description ;
+        sh:name "Archiefbeschrijving"@nl ;
+        sh:description "Uitgebreide beschrijving van archieftoegangen"@nl ;
+        sh:node ob:Rule_description_archive ;
+    ] ;
+    sh:property [
+        sh:path sdo:isPartOf ;
+        sh:name "Onderdeel van"@nl ;
+        sh:description "Bovenliggende rubrieken en series van archiefbestanden"@nl ;
+        sh:node ob:Rule_isPartOf_archive ;
+    ] ;
+    sh:property [
         sh:path sdo:additionalType ;
         sh:name "Archiefsoort"@nl ;
         sh:description "Aanvullende classificatie binnen archieven als Archief of Archiefbestand."@nl ;
         sh:node ob:Rule_additionalType_archive ;
+    ] .
+    
+### --- BESCHRIJVINGEN VAN ARCHIEVEN ---
+ob:ArchiveDescriptionShape a sh:NodeShape ;
+    sh:targetClass ob:Deescription ;
+    sh:name "Archiefbeschrijving"@nl ;
+    sh:description "Uitgebreide beschrijving van archieftoegangen"@nl ;
+    
+    sh:property [
+        sh:path sdo:name ;
+        sh:name "Naam"@nl ;
+        sh:description "Titel van de beschrijving."@nl ;
+        sh:node ob:Rule_name ;
+    ] ;
+    sh:property [
+        sh:path sdo:description ;
+        sh:name "Beschrijving"@nl ;
+        sh:description "Tekst van de beschrijving."@nl ;
+        sh:node ob:Rule_description ;
     ] .
 
 ### --- BEKENDMAKINGEN (Uitbreiding  op CreativeWorkShape) ---

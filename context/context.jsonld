@@ -28,6 +28,10 @@
       "@id": "Bekendmaking",
       "@type": "rdfs:Class"
     },
+    "Description": {
+      "@id": "Description",
+      "@type": "rdfs:Class"
+    },
     "Book": {
       "@id": "sdo:Book",
       "@type": "rdfs:Class"

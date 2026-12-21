@@ -62,6 +62,7 @@ ob:Rule_additionalType           sh:path sdo:additionalType ; sh:node ob:Base_St
 ob:Rule_additionalType_archive   sh:path sdo:additionalType ; sh:node ob:Base_IRI ; sh:minCount 1 ; sh:maxCount 1 ; sh:or ([ sh:class ob:Archive ] [ sh:class ob:ArchiveFile ]) .
 ob:Rule_additionalType_events    sh:path sdo:additionalType ; sh:node ob:Base_IRI ; sh:minCount 1 ; sh:maxCount 1 ; sh:class ob:PersonalEvent .
 ob:Rule_description              sh:path sdo:description ;    sh:node ob:Base_String .
+ob:Rule_description_archive      sh:path sdo:description ;    sh:node ob:Base_IRI ; sh:class ob:Description .
 ob:Rule_hasOccupation            sh:path sdo:hasOccupation ;  sh:node ob:Base_String .
 ob:Rule_keywords                 sh:path sdo:keywords ;       sh:node ob:Base_String .
 ob:Rule_keywords_person          sh:path sdo:keywords ;       sh:node ob:Base_IRI ; sh:or ([ sh:class skos:Concept ] [ sh:class sdo:Place ] [ sh:class sdo:Organization ]) .
@@ -95,7 +96,6 @@ ob:Rule_toLocation         sh:path sdo:toLocation ;      sh:node ob:Base_StringO
 
 # --- Personen en Organisaties (Relaties) ---
 ob:Rule_creator            sh:path sdo:creator ;      sh:node ob:Base_StringOrIRI .
-ob:Rule_contributor        sh:path sdo:contributor ;  sh:node ob:Base_StringOrIRI .
 ob:Rule_publisher          sh:path sdo:publisher ;    sh:node ob:Base_IRI ;  sh:class sdo:Organization .
 ob:Rule_actor              sh:path sdo:actor ;        sh:node ob:Base_IRI ;  sh:class picom:PersonObservation .
 ob:Rule_gender_rec         sh:path sdo:gender ;       sh:node ob:Base_IRI .
@@ -113,15 +113,16 @@ ob:Rule_provider           sh:path sdo:provider ;     sh:node ob:Base_IRI ;  sh:
 # --- Media en Web ---
 ob:Rule_contentUrl         sh:path sdo:contentUrl ;       sh:node ob:Base_IRI .
 ob:Rule_image              sh:path sdo:image ;            sh:node ob:Base_IRI ;  sh:class sdo:ImageObject .
-ob:Rule_thumbnailUrl       sh:path sdo:thumbnailUrl ;     sh:node ob:Base_IRI .
+ob:Rule_thumbnailUrl       sh:path sdo:thumbnailUrl ;     sh:node ob:Base_String .
 ob:Rule_caption            sh:path sdo:caption ;          sh:node ob:Base_String ; sh:maxCount 1 .
-ob:Rule_url                sh:path sdo:url ;              sh:node ob:Base_IRI .
-ob:Rule_associatedMedia    sh:path sdo:associatedMedia ;  sh:node ob:Base_IRI .
+ob:Rule_url                sh:path sdo:url ;              sh:node ob:Base_String ; sh:maxCount 1 .
+ob:Rule_associatedMedia    sh:path sdo:associatedMedia ;  sh:node ob:Base_String .
 ob:Rule_position           sh:path sdo:position ;         sh:node ob:Base_Integer .
 ob:Rule_muxPlaybackId      sh:path ob:muxPlaybackId ;     sh:node ob:Base_String .
 
 # --- Structureel en Rechten ---
-ob:Rule_isPartOf           sh:path sdo:isPartOf ;   sh:node ob:Base_StringOrIRI  .
+ob:Rule_isPartOf           sh:path sdo:isPartOf ;   sh:node ob:Base_String  .
+ob:Rule_isPartOf_archive   sh:path sdo:isPartOf ;   sh:node ob:Base_IRI ; sh:or ([ sh:class rdfs:Resource ] [ sh:class sdo:ArchiveComponent ])  .
 ob:Rule_license            sh:path sdo:license ;    sh:node ob:Base_IRI ; sh:class ob:Rights .
 ob:Rule_position           sh:path sdo:position ;   sh:node ob:Base_Integer .
 ob:Rule_superEvent         sh:path sdo:superEvent ; sh:node ob:Base_IRI ; sh:class sdo:Event .

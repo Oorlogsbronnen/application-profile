@@ -288,7 +288,7 @@ ob:EventShape a sh:NodeShape ;
 
     sh:property [
         sh:path sdo:additionalType ;
-        sh:name "type gebeurtenis"@nl ;
+        sh:name "Type gebeurtenis"@nl ;
         sh:description "Classificatie van de gebeurtenis als persoonlijke gebeurtenis uit de WO2 thesaurus"@nl ;
         sh:node ob:Rule_additionalType_events ;
     ] ;

@@ -52,11 +52,6 @@ skos:Concept a rdfs:Class ;
 	rdfs:label "Thema"@nl ;
 	rdfs:subClassOf ob:Webpagina ; # hack to get all thesaurus content available as webpagina
 	rdfs:comment "Class for thesaurus concepts"@en .
-	
-<https://data.niod.nl/WO2_Thesaurus/6564> a rdfs:Class ;
-	rdfs:label "Locatie"@nl ;
-	rdfs:subClassOf sdo:Place, skos:Concept ;
-	rdfs:comment "Custom class for Oorlogsbronnen locations (oorlogsplekken)"@en .
 
 sdo:Photograph rdfs:subClassOf ob:Afbeelding .
 sdo:ImageObject rdfs:subClassOf ob:Afbeelding .
