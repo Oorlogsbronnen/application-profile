@@ -18,7 +18,7 @@ Deze dataset bevat informatie over getuigen, slachtoffers en andere personen bet
 
 ## Identifiers van personen
 
-Op Oorlogsbronnen wordt informatie over personen uit diverse datasets met [persoonsvermeldingen](/schema#PersoonsVermeldingShape) geïntegreerd, resulterend in meer dan 800.000 unieke [persoonsreconstructies](/schema#PersoonsReconstructieShape). Elke persoonsreconstructie heeft een Persistent Identifier (PID) in de vorm van een Archival Resource Key (ARK), waarin een unieke identifier (UUID) is opgenomen.
+Op Oorlogsbronnen wordt informatie over personen uit diverse datasets met [persoonsvermeldingen](/schema#PersoonsvermeldingShape) geïntegreerd, resulterend in meer dan 800.000 unieke [persoonsreconstructies](/schema#PersoonsReconstructieShape). Elke persoonsreconstructie heeft een Persistent Identifier (PID) in de vorm van een Archival Resource Key (ARK), waarin een unieke identifier (UUID) is opgenomen.
 
 De structuur van een ARK URI is als volgt:
 
