@@ -1,15 +1,53 @@
 {
   "@context": {
-    "id": "@id",
-    "type": "@type",
-    "schema": "http://schema.org/",
-    "url": { "@id": "schema:url", "@type": "@id" },
-    "isPartOf": { "@id": "schema:isPartOf", "@type": "@id" },
-    "holdingArchive": { "@id": "schema:holdingArchive", "@type": "@id" }
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "sdo": "https://schema.org/",
+    "picom": "https://personsincontext.org/model#",
+    "niod": "https://data.niod.nl/WO2_Thesaurus/",
+    "ob": "https://data.oorlogsbronnen.nl/schema#",
+    "pnv": "https://w3id.org/pnv#"
   },
-  "id": "https://www.oorlogslevens.nl/record/Jannetje-Johanna-Schaft/50/730",
-  "type": "schema:ArchiveComponent",
-  "url": "https://search.iisg.amsterdam/Record/ARCH00347#A7a148a46a7",
-  "isPartOf": "http://www.oorlogsbronnen.nl/dataset/iisg_cpn",
-  "holdingArchive": "https://data.niod.nl/Organizations/205"
+  "@graph": [
+    {
+      "@id": "https://www.oorlogslevens.nl/person/oranjehotel/127/1645119177",
+      "http://www.w3.org/ns/prov#hadPrimarySource": {
+        "@id": "https://www.oorlogslevens.nl/record/127/1645119177"
+      }
+    },
+    {
+      "@id": "https://www.oorlogslevens.nl/person/oranjehotel/127/1645119177/arrested",
+      "http://www.w3.org/ns/prov#hadPrimarySource": {
+        "@id": "https://www.oorlogslevens.nl/record/127/1645119177"
+      }
+    },
+    {
+      "@id": "https://www.oorlogslevens.nl/person/oranjehotel/127/1645119177/death",
+      "http://www.w3.org/ns/prov#hadPrimarySource": {
+        "@id": "https://www.oorlogslevens.nl/record/127/1645119177"
+      }
+    },
+    {
+      "@id": "https://www.oorlogslevens.nl/person/oranjehotel/127/1645119177/imprisoned",
+      "http://www.w3.org/ns/prov#hadPrimarySource": {
+        "@id": "https://www.oorlogslevens.nl/record/127/1645119177"
+      }
+    },
+    {
+      "@id": "https://www.oorlogslevens.nl/record/127/1645119177",
+      "@type": "http://www.w3.org/ns/prov#Entity",
+      "sdo:associatedMedia": {
+        "@id": "https://www.oorlogslevens.nl/person/oranjehotel/127/1645119177/image"
+      },
+      "sdo:holdingArchive": {
+        "@id": "https://data.niod.nl/Organizations/311"
+      },
+      "sdo:isPartOf": {
+        "@id": "http://www.oorlogsbronnen.nl/dataset/personen_oranjehotel"
+      },
+      "sdo:url": "https://digitaalmonument.oranjehotel.org/nl/person/1645119177/harm-steen/"
+    }
+  ]
 }

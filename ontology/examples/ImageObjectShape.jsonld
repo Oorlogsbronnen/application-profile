@@ -1,0 +1,28 @@
+{
+  "@context": {
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "sdo": "https://schema.org/",
+    "picom": "https://personsincontext.org/model#",
+    "niod": "https://data.niod.nl/WO2_Thesaurus/",
+    "ob": "https://data.oorlogsbronnen.nl/schema#",
+    "pnv": "https://w3id.org/pnv#"
+  },
+  "@graph": [
+    {
+      "@id": "https://www.oorlogslevens.nl/person/oranjehotel/127/1645119177/image",
+      "@type": "sdo:ImageObject",
+      "sdo:caption": "Portret/afbeelding van Harm Steen",
+      "sdo:thumbnailUrl": "https://digitaalmonument.oranjehotel.org/images/person/20220217063438378.jpg",
+      "sdo:url": "https://digitaalmonument.oranjehotel.org/nl/person/1645119177/harm-steen/"
+    },
+    {
+      "@id": "https://www.oorlogslevens.nl/record/127/1645119177",
+      "sdo:associatedMedia": {
+        "@id": "https://www.oorlogslevens.nl/person/oranjehotel/127/1645119177/image"
+      }
+    }
+  ]
+}

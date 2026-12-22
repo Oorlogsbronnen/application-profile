@@ -1,21 +1,36 @@
 {
   "@context": {
-    "id": "@id",
-    "type": "@type",
-    "schema": "http://schema.org/",
-    "prov": "http://www.w3.org/ns/prov#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
     "xsd": "http://www.w3.org/2001/XMLSchema#",
-    "name": "schema:name",
-    "additionalType": { "@id": "schema:additionalType", "@type": "@id" },
-    "actor": { "@id": "schema:actor", "@type": "@id" },
-    "startDate": { "@id": "schema:startDate", "@type": "xsd:date" },
-    "hadPrimarySource": { "@id": "prov:hadPrimarySource", "@type": "@id" }
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "sdo": "https://schema.org/",
+    "picom": "https://personsincontext.org/model#",
+    "niod": "https://data.niod.nl/WO2_Thesaurus/",
+    "ob": "https://data.oorlogsbronnen.nl/schema#",
+    "pnv": "https://w3id.org/pnv#"
   },
-  "id": "https://www.oorlogslevens.nl/person/Jannetje-Johanna-Schaft/50/730/arrested",
-  "type": "schema:Event",
-  "name": "Gearresteerd",
-  "additionalType": "https://data.niod.nl/WO2_Thesaurus/events/6344",
-  "actor": "https://www.oorlogslevens.nl/person/Jannetje-Johanna-Schaft/50/730",
-  "startDate": "1945-03-21",
-  "hadPrimarySource": "https://www.oorlogslevens.nl/record/Jannetje-Johanna-Schaft/50/730"
+  "@id": "https://www.oorlogslevens.nl/person/oranjehotel/127/1645119177/arrested",
+  "@type": "sdo:Event",
+  "http://www.w3.org/ns/prov#hadPrimarySource": {
+    "@id": "https://www.oorlogslevens.nl/record/127/1645119177"
+  },
+  "sdo:actor": {
+    "@id": "https://www.oorlogslevens.nl/person/oranjehotel/127/1645119177"
+  },
+  "sdo:additionalType": {
+    "@id": "niod:events/6344"
+  },
+  "sdo:description": "Reden arrestatie: Inval bij het zenden met illegale apparatuur.",
+  "sdo:location": [
+    "Zaandam",
+    {
+      "@id": "niod:locations/10150"
+    }
+  ],
+  "sdo:name": "Gearresteerd in Zaandam",
+  "sdo:startDate": {
+    "@type": "xsd:date",
+    "@value": "1944-03-02"
+  }
 }

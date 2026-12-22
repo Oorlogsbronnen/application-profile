@@ -27,4 +27,4 @@ Alle objecten op oorlogsbronnen.nl zijn afkomstig uit externe collecties en beho
 `https://www.oorlogsbronnen.nl/bron/https%3A%2F%2Farchief.amsterdam%2Fbeeldbank%2Fdetail%2F29d838ce-e67d-6334-dedd-5ee0e644c9cd`
 4. Het zelfde object binnen de linked data browser: `https://www.ldmax.nl/organisaties/wo2net/subject?term=%3Chttps%3A%2F%2Farchief.amsterdam%2Fbeeldbank%2Fdetail%2F29d838ce-e67d-6334-dedd-5ee0e644c9cd%3E` 
 
-Zie ook het [Oorlogsbronnen applicatieprofiel](/schema) voor het gebruikte datamodel.
+**Zie ook het [Oorlogsbronnen applicatieprofiel](/schema) voor het gebruikte datamodel.**

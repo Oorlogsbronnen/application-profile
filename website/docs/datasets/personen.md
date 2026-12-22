@@ -9,7 +9,7 @@ Deze dataset bevat informatie over getuigen, slachtoffers en andere personen bet
 
 ## Distributies
 
-- De dataset wordt gepubliceerd op: [https://www.ldmax.nl/datasets/wo2net/personen](https://www.ldmax.nl/datasets/wo2net/personen) en is daar ook te browsen en te bevragen met behulp van SPARQL.
+- De dataset wordt gepubliceerd op: [https://www.ldmax.nl/datasets/wo2net/personen](https://www.ldmax.nl/datasets/wo2net/personen) en is daar te browsen en te bevragen met behulp van SPARQL.
 
 - Daarnaast is de dataset ook beschikbaar via het **Datasetregister** van Netwerk Digitaal Erfgoed: [https://datasetregister.netwerkdigitaalerfgoed.nl/dataset?uri=https://www.ldmax.nl/datasets/wo2net/personen](https://datasetregister.netwerkdigitaalerfgoed.nl/dataset?uri=https://www.ldmax.nl/datasets/wo2net/personen).
 
@@ -34,7 +34,7 @@ De structuur van een ARK URI is als volgt:
 - De URL `https://n2t.net/ark:/59857/p48968c01-9f60-492d-8712-58d3b8c2b388` verwijst naar `https://www.oorlogsbronnen.nl/person/48968c01-9f60-492d-8712-58d3b8c2b388` voor informatie op de website.  
 - De URL `https://n2t.net/ark:/59857/p48968c01-9f60-492d-8712-58d3b8c2b388.ttl` verwijst naar dezelfde data in Turtle formaat (MIME-type `text/turtle`).
 
-Zie ook:
+### Zie ook:
 
 - [Content Negotiation](/services/contentnegotiation.mdx)
 - [Oorlogsbronnen applicatieprofiel](/schema)

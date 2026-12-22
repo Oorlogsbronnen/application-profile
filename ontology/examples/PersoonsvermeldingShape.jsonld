@@ -1,49 +1,69 @@
 {
   "@context": {
-    "id": "@id",
-    "type": "@type",
-    "schema": "http://schema.org/",
-    "pico": "https://personsincontext.org/model#",
-    "prov": "http://www.w3.org/ns/prov#",
-    "identifier": "schema:identifier",
-    "name": "schema:name",
-    "alternateName": "schema:alternateName",
-    "givenName": "schema:givenName",
-    "familyName": "schema:familyName",
-    "gender": { "@id": "schema:gender", "@type": "@id" },
-    "birthDate": "schema:birthDate",
-    "birthPlace": "schema:birthPlace",
-    "deathDate": "schema:deathDate",
-    "deathPlace": "schema:deathPlace",
-    "hasOccupation": "schema:hasOccupation",
-    "about": "schema:about",
-    "keywords": { "@id": "schema:keywords", "@type": "@id" },
-    "hadPrimarySource": { "@id": "prov:hadPrimarySource", "@type": "@id" }
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "sdo": "https://schema.org/",
+    "picom": "https://personsincontext.org/model#",
+    "niod": "https://data.niod.nl/WO2_Thesaurus/",
+    "ob": "https://data.oorlogsbronnen.nl/schema#",
+    "pnv": "https://w3id.org/pnv#"
   },
-  "id": "https://www.oorlogslevens.nl/person/Hannie-Schaft/03/0004",
-  "type": "pico:PersonObservation",
-  "identifier": "Hannie-Schaft/03/0004",
-  "name": "Hannie Schaft",
-  "alternateName": [
-    "Hanneke Schaft",
-    "Het Meisje met het rode haar",
-    "Jannetje Johanna Schaft",
-    "Johanna Schaft"
-  ],
-  "givenName": "Jannetje Johanna",
-  "familyName": "Schaft",
-  "gender": "schema:Female",
-  "birthDate": "1920-09-16",
-  "birthPlace": "Haarlem",
-  "deathDate": "1945-04-17",
-  "deathPlace": "Bloemendaal",
-  "hasOccupation": "Verzetsstrijder",
-  "about": "<p>Jannetje Johanna Schaft (Haarlem, 16 september 1920 – Bloemendaal, 17 april 1945) was een communistische verzetsstrijdster. Schaft was actief voor de Communistische Partij van Nederland en Raad van Verzet. Ze hielp onderduikers en was betrokken bij meerdere executies van Duitsers en collaborateurs. Uiteindelijk werd Schaft opgepakt en geëxecuteerd.</p><p>Bron: Stichting WO2Net | Oorlogsbronnen.nl</p>",
-  "keywords": [
-    "https://data.niod.nl/WO2_Thesaurus/corporaties/4483",
-    "https://data.niod.nl/WO2_Thesaurus/corporaties/4524",
-    "https://data.niod.nl/WO2_Thesaurus/corporaties/4824",
-    "https://data.niod.nl/WO2_Thesaurus/events/7659"
-  ],
-  "hadPrimarySource": "https://data.niod.nl/WO2_biografieen/Hannie-Schaft"
+  "@graph": [
+    {
+      "@id": "https://n2t.net/ark:/59857/p76fe31c4-f36e-4d20-b3b2-442e872646d0",
+      "http://www.w3.org/ns/prov#wasDerivedFrom": {
+        "@id": "https://www.oorlogslevens.nl/person/oranjehotel/127/1645119177"
+      }
+    },
+    {
+      "@id": "https://www.oorlogslevens.nl/person/oranjehotel/127/1645119177",
+      "@type": "picom:PersonObservation",
+      "http://www.w3.org/ns/prov#hadPrimarySource": {
+        "@id": "https://www.oorlogslevens.nl/record/127/1645119177"
+      },
+      "sdo:address": "Zaandam/'s Gravenhage",
+      "sdo:birthDate": {
+        "@type": "xsd:date",
+        "@value": "1916-06-14"
+      },
+      "sdo:birthPlace": "Magelang",
+      "sdo:deathDate": {
+        "@type": "xsd:date",
+        "@value": "1944-09-05"
+      },
+      "sdo:deathPlace": "Vught",
+      "sdo:familyName": "Steen",
+      "sdo:gender": {
+        "@id": "sdo:Male"
+      },
+      "sdo:givenName": "Harm",
+      "sdo:hasOccupation": "Militair",
+      "sdo:identifier": "oranjehotel/127/1645119177",
+      "sdo:keywords": {
+        "@id": "niod:corporaties/4627"
+      },
+      "sdo:name": "Harm Steen",
+      "pnv:initials": "H."
+    },
+    {
+      "@id": "https://www.oorlogslevens.nl/person/oranjehotel/127/1645119177/arrested",
+      "sdo:actor": {
+        "@id": "https://www.oorlogslevens.nl/person/oranjehotel/127/1645119177"
+      }
+    },
+    {
+      "@id": "https://www.oorlogslevens.nl/person/oranjehotel/127/1645119177/death",
+      "sdo:actor": {
+        "@id": "https://www.oorlogslevens.nl/person/oranjehotel/127/1645119177"
+      }
+    },
+    {
+      "@id": "https://www.oorlogslevens.nl/person/oranjehotel/127/1645119177/imprisoned",
+      "sdo:actor": {
+        "@id": "https://www.oorlogslevens.nl/person/oranjehotel/127/1645119177"
+      }
+    }
+  ]
 }
