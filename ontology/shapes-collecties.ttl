@@ -315,13 +315,6 @@ ob:InterviewShape a sh:NodeShape ;
         sh:name "Positie"@nl ;
         sh:node ob:Rule_position ;
     ] .
-    
-### --- INTERVIEWTRANSCRIPTIES ---
-ob:ClosedCaptionShape a sh:NodeShape ;
-    sh:targetClass ob:ClosedCaption ;
-    sh:name "Interviewtranscripties"@nl ;
-    sh:description "Transcripties van audio en video in time based vtt formaat"@nl .
-    
 
 ### --- THESAURUSCONCEPTEN ---
 ob:ConceptShape a sh:NodeShape ;
