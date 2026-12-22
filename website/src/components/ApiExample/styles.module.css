@@ -35,7 +35,7 @@
 
 /* Lange responses niet de hele pagina laten overnemen. */
 .example :global(.theme-code-block) pre {
-  max-height: 24rem;
+  max-height: 14rem;
 }
 
 /* Statusmelding voor schermlezers; visueel verborgen — het label op het
