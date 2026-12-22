@@ -6,7 +6,7 @@ title: Introductie
 
 # data.oorlogsbronnen.nl
 
-Dit is de documentatie voor de gebruikers van het **Oorlogsbronnen dataplatform**: de plek waar ontwikkelaars en informatiespecialisten vinden welke data het Oorlogsbronnen-ecosysteem biedt, hoe die is gestructureerd en hoe je die kunt gebruiken.
+Dit is de documentatie voor de gebruikers van het **Oorlogsbronnen dataplatform**: de plek waar ontwikkelaars en informatiespecialisten kunnen vinden welke datasets WO2Net aanbiedt, hoe de data is gestructureerd en hoe je die kunt gebruiken.
 
 - **[Datasets](datasets/index.md)** — de linked open data-publicaties van WO2Net: Personen, Objecten en de WO2 Thesaurus.
 - **[Applicatieprofiel](schema)** — krijg inzicht in het Oorlogsbronnen applicatieprofiel.

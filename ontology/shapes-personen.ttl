@@ -345,12 +345,6 @@ ob:EventShape a sh:NodeShape ;
         sh:description "Einddatum van de gebeurtenis."@nl ;
         sh:node ob:Rule_endDate ;
     ] .
-
-### --- SUBCLASSES VOOR PERSOONLIJKE GEBEURTENISSEN ---
-ob:PersonalEventShape a sh:NodeShape ;
-    sh:targetClass ob:PersonalEvent ;
-    sh:name "Persoonlijke gebeurtenissen"@nl ;
-    sh:description "Typering van een gebeurtenis als persoonlijke gebeurtenis uit de WO2 thesaurus"@nl .
     
 ### --- AFBEELDINGEN BIJ PERSONEN ---
 ob:ImageObjectShape a sh:NodeShape ;
